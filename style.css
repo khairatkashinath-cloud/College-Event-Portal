@@ -1,0 +1,31 @@
+body {     
+  font-family: Arial;     
+  text-align: center;
+  background-color: #f2f2f2; 
+}
+
+h1 {     
+  background-color: navy;
+  color: white;
+  padding: 20px; 
+}  
+
+.event {  
+  background-color: white;   
+  margin: 20px;   
+  padding: 15px;   
+  border-radius: 8px;  
+}  
+
+input { 
+  padding: 10px;
+  margin: 8px; 
+}
+
+button { 
+  padding: 10px 20px;
+  background-color: navy;
+  color: white;
+  border: none; 
+  cursor: pointer;
+} 
